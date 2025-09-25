@@ -1,0 +1,6 @@
+framework module Pods_TubeBeatz {
+  umbrella header "Pods-TubeBeatz-umbrella.h"
+
+  export *
+  module * { export * }
+}

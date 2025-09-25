@@ -1,0 +1,6 @@
+framework module Pods_TubeBeatz_TubeBeatzUITests {
+  umbrella header "Pods-TubeBeatz-TubeBeatzUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
